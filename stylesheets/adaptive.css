@@ -1,0 +1,60 @@
+@media (max-width: 819px) {
+  .deeper .desktop,
+  .riches .desktop,
+  .credits .desktop {
+    display: none;
+  }
+  .deeper .mobile,
+  .riches .mobile,
+  .credits .mobile {
+    display: block;
+  }
+}
+
+@media (max-width: 739px) {
+  .journey .desktop {
+    display: none;
+  }
+  .journey .mobile {
+    display: block;
+  }
+}
+
+@media (max-width: 639px) {
+  .cave .sign {
+    left: 35%;
+    top: 53.5%;
+    width: 31%;
+    height: 23%;
+  }
+
+  .treasure .desktop,
+  .cave .desktop {
+    display: none;
+  }
+  .treasure .mobile,
+  .cave .mobile {
+    display: block;
+  }
+}
+
+@media (max-width: 559px) {
+  .hero .desktop {
+    display: none;
+  }
+  .hero .mobile {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  object, svg, svg *, .rain img {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .word {
+    opacity: 1;
+    transform: none;
+  }
+}

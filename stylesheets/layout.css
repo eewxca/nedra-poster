@@ -1,0 +1,50 @@
+body {
+  background: #080e10;
+}
+
+/* Кирка для страницы и всех отдельных SVG */
+*, *::before, *::after {
+  cursor: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAADBElEQVR4nLyVbUgTYRzAn912nWfqdXNqWjFNTW1s6FRK6EsSRNQHUSrB+qD40S+WX6Ii6FUoqAgqSPpQEUWkFPoxykx8QdyL6HzJl+nS3dx0upfb7dytbnJjTr290g8Onuf/v+f/4/733D0Q+E8IuUFqruxGIp4Go6mZNLlCrIM4I+AGGQUKZ1ZqgpCkPNC6k4Yy8AR7EirSe73M0MKy65uFdKvtv8dGQZQIAid5SmWHMhc/eb2uEJs3OYGe2LzmCIfH6fIYDWbXgKZvoAZEgSA4cFCmaET3iJ60XS3bu1+csCX3uccAnrZPMeUF+P3Orz9vglhELPtyiqTJichQc01e8tnjWUhgjt5gQOuHcaDT2whG4D2t+jWokeTLvWzOPDUiiEjEkVusbC/Nxyvv1Muw4JxmxgruvtNRNnIDeV57yBe7/Hp2VxmviIWvlSyPPo4DyE2BKgXGK4NCeIBhVNu2bCVllx4Mmrv6F6ngfMvFQrDmEYK+WQdvnZBPFAhfKytbugH0r9rCqGbHmiGfKJBp9XB1t9aEVd/q3ZZrbZSDLAlq2G2tEEQAu7ve1OeAfAkCml7pQN0pqT93QIKC6UV7MoKlCw16w/fgtWG3jpW8bcjxz3VLJOjUOcGL5tIt95251kMRa1S2Y27MGBgPq3XBEpaiTBToDDZw771uy3/xWVMJIpUkfgmuEbJ1O0lY2G1smhgRuISYHIahvKNSDGbj4pQ9oKN3EaNEeJfLaiLCEvFJuG/FYjS2z9nR8zJpSlqmGPV1iFhxwYTVuWxeMv7g1kCxSDhm1KriKy+1zlW72zc/ViQWIDBcG3gPFKuEw7ZBHr5wu59kx+UFYvDHQh7hFUUj8YkmJ80emjnX8HBodVOGA3lFaRWXF8ZD4pdZiFkYS3PrTY4KeTaGzBMk+019YnOieEk4ZjTDj2GopAxPgqtXbPQJLi7iWxSphGNCpaqjvUBN00xhUq4i3T6tNfnfEVuQLRyrhIPdiRTNCBAv4zv6txUK57SMhrgW4yOiYyIW/gIAAP//xQWEsAAAAAZJREFUAwCY1mMEDi8X2gAAAABJRU5ErkJggg==") 2 2, url("../images/pickaxe.png") 2 2, auto !important;
+}
+
+.mobile {
+  display: none;
+}
+
+.star, .shine, .glow, .rain {
+  pointer-events: none;
+}
+
+/* Область наведения совпадает с табличкой */
+.cave {
+  position: relative;
+  overflow: hidden;
+}
+
+.cave .sign {
+  position: absolute;
+  left: 39%;
+  top: 60%;
+  width: 26%;
+  height: 20%;
+}
+
+.rain {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+}
+
+.rain img {
+  position: absolute;
+  width: 7%;
+  top: -18%;
+}
+
+.rain img:nth-child(1) { left: 14%; animation-delay: -1s; }
+.rain img:nth-child(2) { left: 68%; animation-delay: -0.5s; }
+.rain img:nth-child(3) { left: 36%; animation-delay: -1.6s; }
+.rain img:nth-child(4) { left: 83%; animation-delay: -2.2s; }
+.rain img:nth-child(5) { left: 51%; animation-delay: -0.8s; }
+.rain img:nth-child(6) { left: 24%; animation-delay: -2.6s; }
+.rain img:nth-child(7) { left: 61%; animation-delay: -1.9s; }

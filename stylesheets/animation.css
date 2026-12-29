@@ -1,0 +1,205 @@
+/* Звёзды */
+.star, .glow {
+  animation: sparkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes sparkle {
+  from { opacity: 0.28; }
+  to { opacity: 1; }
+}
+
+/* Название и созвездие */
+.letter {
+  animation: appear 1.5s ease-out both;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+.sky {
+  stroke-dasharray: 1;
+  animation: draw 1.25s ease-in-out both;
+}
+
+@keyframes draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Бегущие строки */
+.desktop_deeper {
+  animation: deeper 2.9s linear infinite;
+}
+
+.mobile_deeper {
+  animation: deeperPhone 2.9s linear infinite;
+}
+
+.desktop_riches {
+  animation: riches 4.2s linear infinite;
+}
+
+.mobile_riches {
+  animation: richesPhone 4.2s linear infinite;
+}
+
+.desktop_credits {
+  animation: credits 15s linear infinite;
+}
+
+.mobile_credits {
+  animation: credits 9s linear infinite;
+}
+
+@keyframes deeper {
+  to { transform: translateX(-167.67px); }
+}
+
+@keyframes deeperPhone {
+  to { transform: translateX(-130px); }
+}
+
+@keyframes riches {
+  to { transform: translateX(-275px); }
+}
+
+@keyframes richesPhone {
+  to { transform: translateX(-195px); }
+}
+
+@keyframes credits {
+  to { transform: translateX(-100%); }
+}
+
+/* Кристаллы */
+.float {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 1.4s;
+}
+
+.gem:hover .float, .gem:active .float {
+  transform: translateY(-5px) rotate(6deg);
+  animation: drift 6s ease-in-out 1.4s infinite;
+}
+
+@keyframes drift {
+  50% { transform: translateY(3px) rotate(-5deg); }
+}
+
+.shine {
+  animation: glint 8s ease-in-out infinite;
+}
+
+@keyframes glint {
+  0%, 55% {
+    transform: translateX(-220px);
+    opacity: 0;
+  }
+  68% { opacity: 0.85; }
+  85%, 100% {
+    transform: translateX(410px);
+    opacity: 0;
+  }
+}
+
+/* Камнепад */
+.sign:hover + .rain,
+.sign:active + .rain,
+.sign:focus-visible + .rain {
+  visibility: visible;
+}
+
+.rain img {
+  animation: fall 3s ease-in infinite;
+  animation-play-state: paused;
+}
+
+.sign:hover + .rain img,
+.sign:active + .rain img,
+.sign:focus-visible + .rain img {
+  animation-play-state: running;
+}
+
+@keyframes fall {
+  from {
+    top: -18%;
+    transform: rotate(-22deg);
+  }
+  to {
+    top: 105%;
+    transform: rotate(147deg);
+  }
+}
+
+/* Жёлтая линия идёт по точкам. Пунктир остаётся на месте. */
+.route {
+  stroke-dasharray: 1;
+  animation: path 7.5s linear infinite;
+}
+
+@keyframes path {
+  0% { stroke-dashoffset: 1; }
+  62%, 100% { stroke-dashoffset: 0; }
+  0%, 88% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* Слова с шапочками */
+.word {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 1.3s, opacity 0.9s;
+}
+
+.first {
+  transform: translateY(258px) scale(0.45);
+}
+
+.second {
+  transform: translate(125px, -145px) scale(0.45);
+  transition-delay: 0.18s;
+}
+
+.third {
+  transform: translate(-224px, 116px) scale(0.45);
+  transition-delay: 0.36s;
+}
+
+.mobile_words .first {
+  transform: translateY(197px) scale(0.45);
+}
+
+.mobile_words .second {
+  transform: translate(95px, -110px) scale(0.45);
+}
+
+.mobile_words .third {
+  transform: translate(-171px, 88px) scale(0.45);
+}
+
+.intuition:hover .word,
+.intuition:focus .word,
+.intuition:active .word {
+  opacity: 1;
+  transform: none;
+}
+
+/* Появление при прокрутке */
+@supports (animation-timeline: view()) {
+  section:not(.hero) object {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 36%;
+  }
+}
+
+@keyframes reveal {
+  from { opacity: 0.15; }
+  to { opacity: 1; }
+}
